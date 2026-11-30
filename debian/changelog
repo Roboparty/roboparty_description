@@ -1,3 +1,9 @@
+roboparty-description (1.2.3-1) stable; urgency=medium
+
+  * Honor INSTALL_PREFIX when installing the description files.
+
+ -- wentywenty <2321901849@qq.com>  Mon, 30 Nov 2026 14:41:10 +0800
+
 roboparty-description (1.2.2-1) stable; urgency=medium
 
   * Add rp1_description and install it to the configured install prefix (default /opt/roboparty)/share/.
